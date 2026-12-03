@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <style>
+    body {
+      margin: 0;
+      font-family: Verdana, sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #4b0082;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    ul {
+      list-style-type: circle;
+    }
+
+    img {
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 15px;
+      width: 300px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px #aaa;
+    }
+
+    footer {
+      background-color: #2f4f4f;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>SkyRoute Travel Services</h1>
+  <nav>
+    <a href="#places">Places</a>
+    <a href="#offers">Offers</a>
+    <a href="#reserve">Reservation</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="places">
+  <h2>Popular Tourist Places</h2>
+  <ul>
+    <li>Rome-Italy</li>
+    <li>Kyoto-Japan</li>
+    <li>Dubai-UAE</li>
+  </ul>
+
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+       width="220" height="150" alt="Travel Image">
+</section>
+<section id="offers">
+  <h2>Available Travel Plans</h2>
+  <ol>
+    <li>Budget Friendly Tour</li>
+    <li>Family Holiday Package</li>
+    <li>Adventure Explorer</li>
+    <li>Premium International Trip</li>
+  </ol>
+</section>
+
+<section id="reserve">
+  <h2>Travel Reservation Form</h2>
+
+  <form>
+    <label>Name:</label><br>
+    <input type="text" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" required><br><br>
+
+    <label>Destination:</label><br>
+    <select>
+      <option>Rome</option>
+      <option>Kyoto</option>
+      <option>Dubai</option>
+    </select><br><br>
+    <label>Journey Date:</label><br>
+    <input type="date"><br><br>
+    <label>Plan Type:</label><br>
+    <input type="radio" name="plan"> Basic
+    <input type="radio" name="plan"> Deluxe<br>
+    <input type="submit" value="Confirm Booking">
+  </form>
+</section>
+</main>
+<footer>
+  <p>© 2026 SkyRoute Travels</p>
+  <p>Email: support@skyroute.com</p>
+</footer>    
+</body>
+</html>
